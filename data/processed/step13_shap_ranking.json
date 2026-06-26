@@ -1,0 +1,102 @@
+[
+  {
+    "feature": "oh_ml60",
+    "mean_abs_shap": 0.1359909325838089
+  },
+  {
+    "feature": "no2_ml60",
+    "mean_abs_shap": 0.1271020472049713
+  },
+  {
+    "feature": "so2_ml60",
+    "mean_abs_shap": 0.06523564457893372
+  },
+  {
+    "feature": "c5h8_ml60",
+    "mean_abs_shap": 0.036006372421979904
+  },
+  {
+    "feature": "no_ml60",
+    "mean_abs_shap": 0.032588690519332886
+  },
+  {
+    "feature": "hcho_ml60",
+    "mean_abs_shap": 0.017481354996562004
+  },
+  {
+    "feature": "co_ml60",
+    "mean_abs_shap": 0.013531466014683247
+  },
+  {
+    "feature": "AOD550_true_CAMS",
+    "mean_abs_shap": 0.013466127216815948
+  },
+  {
+    "feature": "longitude",
+    "mean_abs_shap": 0.012209925800561905
+  },
+  {
+    "feature": "t_era5_925hPa_K",
+    "mean_abs_shap": 0.009099368005990982
+  },
+  {
+    "feature": "go3_ml60",
+    "mean_abs_shap": 0.008196460083127022
+  },
+  {
+    "feature": "v_era5_925hPa_ms",
+    "mean_abs_shap": 0.007714604958891869
+  },
+  {
+    "feature": "q_era5_925hPa_kgkg",
+    "mean_abs_shap": 0.007578810676932335
+  },
+  {
+    "feature": "z_era5_925hPa_m2s2",
+    "mean_abs_shap": 0.006915622856467962
+  },
+  {
+    "feature": "latitude",
+    "mean_abs_shap": 0.006736010313034058
+  },
+  {
+    "feature": "rh_era5_925hPa_pct",
+    "mean_abs_shap": 0.005834389012306929
+  },
+  {
+    "feature": "month_sin",
+    "mean_abs_shap": 0.0055946907959878445
+  },
+  {
+    "feature": "SZA_deg",
+    "mean_abs_shap": 0.004981167148798704
+  },
+  {
+    "feature": "ch4_c_ml60",
+    "mean_abs_shap": 0.004427884705364704
+  },
+  {
+    "feature": "w_era5_925hPa_Pas",
+    "mean_abs_shap": 0.0034843299072235823
+  },
+  {
+    "feature": "u_era5_925hPa_ms",
+    "mean_abs_shap": 0.0031229048036038876
+  },
+  {
+    "feature": "aermr04_ml60",
+    "mean_abs_shap": 0.002488276921212673
+  },
+  {
+    "feature": "aermr11_ml60",
+    "mean_abs_shap": 0.0015192688442766666
+  },
+  {
+    "feature": "aermr09_ml60",
+    "mean_abs_shap": 0.0013380759628489614
+  },
+  {
+    "feature": "month_cos",
+    "mean_abs_shap": 0.0004372285329736769
+  }
+]

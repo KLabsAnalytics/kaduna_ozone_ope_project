@@ -1,0 +1,29 @@
+{
+  "FEATURE_COLS": [
+    "t_era5_925hPa_K",
+    "rh_era5_925hPa_pct",
+    "q_era5_925hPa_kgkg",
+    "u_era5_925hPa_ms",
+    "v_era5_925hPa_ms",
+    "w_era5_925hPa_Pas",
+    "z_era5_925hPa_m2s2",
+    "go3_ml60",
+    "no2_ml60",
+    "no_ml60",
+    "co_ml60",
+    "hcho_ml60",
+    "oh_ml60",
+    "so2_ml60",
+    "c5h8_ml60",
+    "ch4_c_ml60",
+    "aermr09_ml60",
+    "aermr04_ml60",
+    "aermr11_ml60",
+    "AOD550_true_CAMS",
+    "SZA_deg",
+    "latitude",
+    "longitude",
+    "month_sin",
+    "month_cos"
+  ]
+}

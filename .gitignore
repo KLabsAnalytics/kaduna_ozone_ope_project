@@ -1,0 +1,50 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Large intermediate artefacts (regenerate via scripts)
+*.pdf
+
+# One-off fix/debug scripts (already applied)
+apply_windows_fixes.py
+fix_ope_and_retrain.py
+test_app.py
+run_app.bat
+
+# Backup copies (pre-fix snapshots)
+backups/
+
+# DOCX report build artifacts
+reports/docx_report_source/
+
+# Debug/comparison figures (not part of deliverables)
+figures/figF*
+
+# Logs
+*.log
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg

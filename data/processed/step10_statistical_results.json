@@ -1,0 +1,127 @@
+{
+  "shapiro_wilk_raw": {
+    "Harmattan": {
+      "W": 0.9044588816962863,
+      "p": 0.0006766370007353068,
+      "n_months": 50,
+      "normal_at_0.05": false
+    },
+    "Non-Harmattan": {
+      "W": 0.973795541900274,
+      "p": 0.14926470138240483,
+      "n_months": 70,
+      "normal_at_0.05": true
+    }
+  },
+  "shapiro_wilk_log": {
+    "Harmattan": {
+      "W": 0.9529751403723768,
+      "p": 0.04526050743984444,
+      "normal_at_0.05": false
+    },
+    "Non-Harmattan": {
+      "W": 0.9893912164925698,
+      "p": 0.8229855361782068,
+      "normal_at_0.05": true
+    }
+  },
+  "harmattan_vs_nonharmattan": {
+    "n_year_pairs": 10,
+    "harmattan_mean": 3.6823870999622215,
+    "nonharmattan_mean": 6.391959119996278,
+    "mean_diff_harm_minus_nonharm": -2.7095720200340567,
+    "shapiro_on_diffs_W": 0.9087804892810466,
+    "shapiro_on_diffs_p": 0.27271890847327307,
+    "diffs_normal_at_0.05": true,
+    "test_used": "Paired t-test",
+    "statistic": -16.53485687177172,
+    "p_value": 4.827370382835628e-08,
+    "significant_at_0.05": true,
+    "years": [
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "harmattan_values": [
+      3.5096398906428825,
+      3.9803370859661804,
+      4.183475350298393,
+      3.9646119854291344,
+      3.4561541104832365,
+      3.3859376046410268,
+      3.604629662950164,
+      3.4772917780277046,
+      3.6250264840319617,
+      3.636767047151531
+    ],
+    "nonharmattan_values": [
+      6.3624165195931655,
+      7.538241734838794,
+      6.418349795364188,
+      5.544084962713093,
+      6.1689573903240085,
+      6.173949645008483,
+      6.353864767866989,
+      6.525340012603598,
+      6.269725609498598,
+      6.564660762151861
+    ]
+  },
+  "spearman_correlations": {
+    "OPE_vs_Temperature": {
+      "rho": -0.14482255712202233,
+      "p": 0.11452464860607856,
+      "n": 120,
+      "significant_at_0.05": false
+    },
+    "OPE_vs_jNO2": {
+      "rho": 0.7533023126606013,
+      "p": 3.241036454598653e-23,
+      "n": 120,
+      "significant_at_0.05": true
+    },
+    "OPE_vs_Humidity": {
+      "rho": 0.7696645600388915,
+      "p": 9.575746093244892e-25,
+      "n": 120,
+      "significant_at_0.05": true
+    }
+  },
+  "mann_kendall_trend": {
+    "trend": "no trend",
+    "h": false,
+    "p": 0.7285606663511108,
+    "z": -0.34704080132494014,
+    "Tau": -0.021568627450980392,
+    "s": -154.0,
+    "slope_per_month": -0.0014743813291876542,
+    "slope_per_year": -0.01769257595025185,
+    "n_months": 120,
+    "interpretation": "No statistically significant no trend trend (Mann-Kendall p=0.7286)."
+  },
+  "bootstrap_ci_by_season": {
+    "Harmattan": {
+      "n_months": 50,
+      "observed_mean": 3.682387099962221,
+      "boot_mean": 3.6814715922300048,
+      "ci_lower_95": 3.508942248053699,
+      "ci_upper_95": 3.868670236268883
+    },
+    "Non-Harmattan": {
+      "n_months": 70,
+      "observed_mean": 6.391959119996277,
+      "boot_mean": 6.391182027403087,
+      "ci_lower_95": 6.152534665698421,
+      "ci_upper_95": 6.634492373828669
+    }
+  },
+  "data_coverage_note": "Source data covers 2015-01 to 2024-12 (120 months). The analysis plan's '2015-2025' window is not fully realizable from the uploaded files; all tests use the complete available 120-month record.",
+  "target_variable_note": "OPE_corrected used throughout: physically validated net HOx-chain OPE, range 2-10 (corrected from bugged Leighton formula). See OPE_Bug_Fix_Report.docx for the full derivation."
+}
