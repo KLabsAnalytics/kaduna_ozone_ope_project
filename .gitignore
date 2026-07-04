@@ -34,8 +34,8 @@ run_app.bat
 # Backup copies (pre-fix snapshots)
 backups/
 
-# DOCX report build artifacts
-reports/docx_report_source/
+# Reports folder — DOCX/XLSX/CSV/JSON deliverables not referenced by the frontend
+reports/
 
 # Debug/comparison figures (not part of deliverables)
 figures/figF*
